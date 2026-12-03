@@ -17,8 +17,8 @@
   "homepage": "https://github.com/billythekid/coronadarts",
   "devDependencies": {
     "@tailwindcss/forms": "^0.5.0",
+    "@tailwindcss/postcss": "^4.3.5",
     "@vitejs/plugin-vue": "^6.0.7",
-    "autoprefixer": "^10.4.4",
     "axios": "^1.20",
     "lodash": "^4.17.23",
     "postcss": "^8.5.23",
